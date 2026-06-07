@@ -3,23 +3,23 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, Download } from "lucide-react";
-import { onlineEvents } from "@/data/events";
+import { performance } from "@/data/events";
 
 export async function getStaticPaths() {
-  const paths = onlineEvents.map((event) => ({
+  const paths = performance.map((event) => ({
     params: { slug: event.title.toLowerCase().replace(/\s+/g, "-") },
   }));
   return { paths, fallback: false };
 }
 
 export async function getStaticProps({ params }: { params: { slug: string } }) {
-  const event = onlineEvents.find(
+  const event = performance.find(
     (e) => e.title.toLowerCase().replace(/\s+/g, "-") === params.slug
   );
   return { props: { event } };
 }
 
-export default function EventDetail({ event }: { event: typeof onlineEvents[0] }) {
+export default function EventDetail({ event }: { event: typeof performance[0] }) {
   if (!event) {
     return (
       <Container>
@@ -68,7 +68,7 @@ export default function EventDetail({ event }: { event: typeof onlineEvents[0] }
         </div>
 
         {/* Download Button - Below Poster */}
-        <div className="mt-8 text-center">
+        {/* <div className="mt-8 text-center">
           <p className="mb-4 text-black font-bold">
             Download Event Rules for {event.title}
           </p>
@@ -82,7 +82,7 @@ export default function EventDetail({ event }: { event: typeof onlineEvents[0] }
             <Download className="mr-2 h-4 w-4" />
             Event Rules
           </a>
-        </div>
+        </div> */}
       </div>
     </Container>
   );

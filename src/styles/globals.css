@@ -7,26 +7,23 @@
 
 @layer base {
   :root {
-    --background: 156 34% 96%;
-    --foreground: 152 32% 10%;
+     --background: 0 0% 7%;
+    --foreground: 0 0% 96%;
 
-    --card: 156 32% 100%;
-    --card-foreground: 152 32% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 95% 55%;
 
     --popover: 156 32% 100%;
     --popover-foreground: 152 32% 10%;
 
-    --primary: 82 69% 23%;
-    --primary-foreground: 156 34% 96%;
-
-    --secondary: 161 55% 46%;
-    --secondary-foreground: 154 30% 10%;
-
+    --primary: 24 95% 55%;
+    --primary-foreground: 24 15% 10%;
+    
     --muted: 156 22% 84%;
     --muted-foreground: 156 14% 44%;
 
-    --accent: 156 22% 84%;
-    --accent-foreground: 152 32% 10%;
+    --accent: 35 95% 58%;
+    --accent-foreground: 35 15% 10%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;

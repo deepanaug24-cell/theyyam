@@ -20,9 +20,9 @@ import {
   Sigma,
   Server,
 } from "lucide-react";
-import { onlineEvents, offlineEvents } from "@/data/events";
+import { afterPerformance, backstage, costumes, makeup, performance } from "@/data/events";
 
-const aboutStats = [{ label: "Offline events", value: "13" }, { label: "Online events", value: "3" },{ label: "No of days", value: "2" }, { label: "Event Date", value: "May 20, 21" }];
+const aboutStats = [{ value: "Pottan Theyyam" }, { value: "Kari Chamundi"},{ value: "Gulikan" }, { value: "Raktha Chamundi" }];
 
 const projectDetails = [
   {
@@ -464,17 +464,29 @@ export default function Home() {
               data-scroll-speed="-.01"
               className="relative mx-auto w-full aspect-[4/3] md:aspect-[16/9]"
             >
-              <Image
-                src="/assets/WhatsApp Image 2026-04-17 at 9,50,22 PM-Picsart-AiImageEnhancer-Picsart-BackgroundRemover.jpeg"
-                alt="Agronova 26 emblem"
-                fill
-                priority
-                sizes="100vw"
-                className="object-contain p-2"
-              />
+              <div className="flex justify-center items-center h-[600px]">
+
+                {/* <iframe
+                  src= "/assets/home.mp4"
+                  width="800"
+                  height="450"
+                  allow="autoplay">
+                </iframe> */}
+
+                <video
+                    className="w-[800px] h-[450px]"
+                    autoPlay
+                    loop
+                    controls
+                    playsInline
+                  >
+                    <source src="/assets/home.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+              </div>
             </div>
             <span className="-mt-16 md:-mt-48 flex flex-row items-center justify-center space-x-2 relative z-30">
-              <Link href="#registration">
+              {/* <Link href="#registration">
                 <Button>
                   Register <ChevronRight className="ml-1 h-4 w-4" />
                 </Button>
@@ -491,7 +503,13 @@ export default function Home() {
                   variant="outline"
                 >
                   <a href="/agenda.pdf" download className="w-full">Agenda</a>                
-                </Button>      
+                </Button>       */}
+                <div className="relative h-20">
+
+                </div>
+                <h2 className="text-justify text-2xl font-bold leading-relaxed tracking-tight text-primary xl:text-[36px] xl:leading-[1.5]">
+                 THEYYAM ( A Vibrant Spiritual Art )
+               </h2>
             </span>
           </div>
          
@@ -514,16 +532,16 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-6 pt-4 xl:grid-cols-4 xl:gap-8">
                 {aboutStats.map((stat) => (
                   <div
-                    key={stat.label}
+                    key={stat.value}
                     className="group relative flex flex-col space-y-2 rounded-lg border border-primary/60 bg-primary p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-1"
                   >
                     <div className="pointer-events-none absolute inset-0 rounded-lg border border-primary/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
-                    <span className="clash-grotesk relative text-white text-5xl font-bold tracking-tight xl:text-4xl">
+                    <span className="clash-grotesk relative text-white text-2xl font-bold tracking-tight xl:text-2xl">
                       {stat.value}
                     </span>
-                    <span className="relative text-sm leading-snug tracking-tight text-white/80 xl:text-base group-hover:text-white transition-colors">
+                    {/* <span className="relative text-sm leading-snug tracking-tight text-white/80 xl:text-base group-hover:text-white transition-colors">
                       {stat.label}
-                    </span>
+                    </span> */}
                   </div>
                 ))}
               </div>
@@ -531,34 +549,44 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Events Online */}
-        <section id="events-online" data-scroll-section className="my-40">
+         <section id="makeup" data-scroll-section className="my-40">
           <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
-            <h2 className=" clash-grotesk mt-3 text-4xl font-semibold tracking-tight xl:text-6xl">
-              Online Events
+            <h2 className=" clash-grotesk mt-3 text-3xl font-semibold tracking-tight xl:text-5xl">
+              Makeup
             </h2>
 
             <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-              {onlineEvents.map((event) => (
+              {makeup.map((event) => (
                 <div
                   key={event.title}
-                  className="group relative rounded-xl border border-primary/60 bg-primary p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-2 overflow-hidden"
+                  className="group relative rounded-xl border border-white/60 bg-white/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-2 overflow-hidden"
                 >
-                  <div className="pointer-events-none absolute inset-0 rounded-xl border border-primary/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
+                  <div className="pointer-events-none absolute inset-0 rounded-xl border border-white/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
                   <div className="pointer-events-none absolute -inset-px opacity-0 rounded-xl bg-gradient-to-br from-white/20 to-transparent transition-opacity duration-300 group-hover:opacity-100" />
-                  <h3 className="relative text-xl font-semibold tracking-tight text-white group-hover:text-white/95 transition-colors">
-                    {event.title}
-                  </h3>
-                  {event.description && (
-                    <p className="relative mt-2 text-sm leading-relaxed text-white/80 group-hover:text-white/90 transition-colors">
-                      {event.description}
-                    </p>
+                  {event.image && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                      <Image
+                        src={event.image}
+                        alt={event.title}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                   {event.video && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                       <iframe
+                          src={event.video}
+                          className="w-full h-full"
+                          allow="autoplay"
+                        />
+                    </div>
                   )}
                   <Link
-                    href={`/online-event/${event.title.toLowerCase().replace(/\s+/g, "-")}`}
-                    className="relative mt-4 inline-flex items-center justify-center bg-white text-primary hover:bg-white/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200 px-4 py-2 rounded-md"
+                    href={`/makeup/${event.title.toLowerCase().replace(/\s+/g, "-")}`}
+                    className="relative mt-4 inline-flex items-center justify-center bg-primary text-white hover:bg-primary/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200 px-4 py-2 rounded-md"
                   >
-                    Get more info
+                    Know More...
                   </Link>
                 </div>
               ))}
@@ -566,8 +594,195 @@ export default function Home() {
           </div>
         </section>
 
+          {/* Costumes */}
+        <section id="costumes" data-scroll-section className="my-40">
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <h2 className=" clash-grotesk mt-3 text-3xl font-semibold tracking-tight xl:text-5xl">
+              Costumes
+            </h2>
+
+            <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {costumes.map((event) => (
+                <div
+                  key={event.title}
+                  className="group relative rounded-xl border border-white/60 bg-white/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-2 overflow-hidden"
+                >
+                  <div className="pointer-events-none absolute inset-0 rounded-xl border border-white/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
+                  <div className="pointer-events-none absolute -inset-px opacity-0 rounded-xl bg-gradient-to-br from-white/20 to-transparent transition-opacity duration-300 group-hover:opacity-100" />
+                  {event.image && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                      <Image
+                        src={event.image}
+                        alt={event.title}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                  <Link
+                    href={`/costumes/${event.title.toLowerCase().replace(/\s+/g, "-")}`}
+                    className="relative mt-4 inline-flex items-center justify-center bg-primary text-white hover:bg-primary/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200 px-4 py-2 rounded-md"
+                  >
+                    Know More...
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+         {/* Backstage */}
+        <section id="backstage" data-scroll-section className="my-40">
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <h2 className=" clash-grotesk mt-3 text-3xl font-semibold tracking-tight xl:text-5xl">
+              Backstage
+            </h2>
+
+            <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {backstage.map((event) => (
+                <div
+                  key={event.title}
+                  className="group relative rounded-xl border border-white/60 bg-white/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-2 overflow-hidden"
+                >
+                  <div className="pointer-events-none absolute inset-0 rounded-xl border border-white/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
+                  <div className="pointer-events-none absolute -inset-px opacity-0 rounded-xl bg-gradient-to-br from-white/20 to-transparent transition-opacity duration-300 group-hover:opacity-100" />
+                  {event.image && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                      <Image
+                        src={event.image}
+                        alt={event.title}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                   {event.video && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                       <iframe
+                          src={event.video}
+                          className="w-full h-full"
+                          allow="autoplay"
+                        />
+                    </div>
+                  )}
+                  <Link
+                    href={`/backstage/${event.title.toLowerCase().replace(/\s+/g, "-")}`}
+                    className="relative mt-4 inline-flex items-center justify-center bg-primary text-white hover:bg-primary/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200 px-4 py-2 rounded-md"
+                  >
+                    Know More...
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+
+         {/* Performance */}
+        <section id="performance" data-scroll-section className="my-40">
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <h2 className=" clash-grotesk mt-3 text-3xl font-semibold tracking-tight xl:text-5xl">
+              Performance
+            </h2>
+
+            <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {performance.map((event) => (
+                <div
+                  key={event.title}
+                  className="group relative rounded-xl border border-white/60 bg-white/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-2 overflow-hidden"
+                >
+                  <div className="pointer-events-none absolute inset-0 rounded-xl border border-white/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
+                  <div className="pointer-events-none absolute -inset-px opacity-0 rounded-xl bg-gradient-to-br from-white/20 to-transparent transition-opacity duration-300 group-hover:opacity-100" />
+                  {/* <h3 className="relative text-xl font-semibold tracking-tight text-white group-hover:text-white/95 transition-colors">
+                    {event.title}
+                  </h3> */}
+                  {/* {event.description && (
+                    <p className="relative mt-2 text-sm leading-relaxed text-white/80 group-hover:text-white/90 transition-colors">
+                      {event.description}
+                    </p>
+                  )} */}
+                  {event.image && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                      <Image
+                        src={event.image}
+                        alt={event.title}
+                        layout="fill"
+                        objectFit="cover"
+                        className="transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                   {event.video && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                       <iframe
+                          src={event.video}
+                          className="w-full h-full"
+                          allow="autoplay"
+                        />
+                    </div>
+                  )}
+                  <Link
+                    href={`/performance/${event.title.toLowerCase().replace(/\s+/g, "-")}`}
+                    
+                    className="relative mt-4 inline-flex items-center justify-center bg-primary text-white hover:bg-primary/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200 px-4 py-2 rounded-md"
+                  >
+                    Know More...
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+         {/* After Performance */}
+        <section id="afterPerformance" data-scroll-section className="my-40">
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <h2 className=" clash-grotesk mt-3 text-3xl font-semibold tracking-tight xl:text-5xl">
+              After Performance
+            </h2>
+
+            <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {afterPerformance.map((event) => (
+                <div
+                  key={event.title}
+                  className="group relative rounded-xl border border-white/60 bg-white/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-primary/100 hover:shadow-[0_0_30px_rgba(131,177,36,0.4)] hover:-translate-y-2 overflow-hidden"
+                >
+                  <div className="pointer-events-none absolute inset-0 rounded-xl border border-white/0 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] transition-all duration-300 group-hover:border-primary/40 group-hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2)]" />
+                  <div className="pointer-events-none absolute -inset-px opacity-0 rounded-xl bg-gradient-to-br from-white/20 to-transparent transition-opacity duration-300 group-hover:opacity-100" />
+                  {event.image && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                      <Image
+                        src={event.image}
+                        alt={event.title}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                   {event.video && (
+                    <div className="relative mt- h-80 w-full overflow-hidden rounded-md">
+                       <iframe
+                          src={event.video}
+                          className="w-full h-full"
+                          allow="autoplay"
+                        />
+                    </div>
+                  )}
+                  <Link
+                    href={`/afterPerformance/${event.title.toLowerCase().replace(/\s+/g, "-")}`}
+                    className="relative mt-4 inline-flex items-center justify-center bg-primary text-white hover:bg-primary/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200 px-4 py-2 rounded-md"
+                  >
+                    Know More...
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+
         {/* Events Offline */}
-        <section id="events-offline" data-scroll-section className="my-40">
+        {/*<section id="events-offline" data-scroll-section className="my-40">
           <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
             <h2 className=" clash-grotesk mt-3 text-4xl font-semibold tracking-tight xl:text-6xl">
               Offline Events
@@ -599,10 +814,10 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </section>
+        </section>  */}
 
         {/* Registration Instructions */}
-        <section id="registration" data-scroll-section className="my-40">
+       {/* <section id="registration" data-scroll-section className="my-40">
           <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
              <h2 className=" clash-grotesk mt-3 text-4xl font-semibold tracking-tight xl:text-6xl">
               Registration
@@ -654,10 +869,10 @@ export default function Home() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* Contact */}
-        <section id="contact" data-scroll-section className="my-64">
+       {/* <section id="contact" data-scroll-section className="my-64">
           <h2 className="clash-grotesk mt-3 text-4xl font-semibold tracking-tight xl:text-6xl mb-6 text-foreground text-center">
             Contact Info
           </h2>
@@ -666,7 +881,7 @@ export default function Home() {
             className="mx-auto flex flex-col items-center justify-center rounded-lg border border-primary/60 bg-primary px-6 py-8 text-center xl:py-12 max-w-2xl"
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-2xl">
-              {/* Phone Card 1 */}
+              {/* Phone Card 1 
               <a
                 href="tel:+918248961330"
                 className="text-primary hover:text-primary"
@@ -681,7 +896,7 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* Phone Card 2 */}
+             
               <a
                 href="tel:+918220915749"
                 className="text-primary hover:text-primary"
@@ -696,7 +911,7 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* Instagram Card */}
+            
               <a
                 href="https://instagram.com/agronova.2026"
                 target="_blank"
@@ -713,7 +928,7 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* Email Card */}
+              
               <a
                 href="mailto:tnau.agronova26@gmail.com"
                 className="text-primary hover:text-primary"
@@ -729,16 +944,16 @@ export default function Home() {
               </a>
             </div>
 
-            {/* Brochure Button
+            Brochure Button
             <div className="mt-8 w-full max-w-2xl">
               <a href="/308065124_464535789048420_7533850199481911634_n.jpg" download className="w-full">
                 <Button className="relative w-full bg-white text-primary hover:bg-white/90 font-semibold shadow-lg hover:shadow-xl transition-all duration-200">
                   <span>Download Brochure</span>
                 </Button>
               </a>
-            </div> */}
+            </div> 
           </div>
-        </section>
+        </section> */}
       </div>
     </Container>
   );

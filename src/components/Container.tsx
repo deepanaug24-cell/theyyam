@@ -40,16 +40,18 @@ const variants = {
 const navLinks = [
   { href: "#home", text: "Home" },
   { href: "#about", text: "About" },
+  { href: "#makeup", text: "Makeup" },
+  { href: "#costumes", text: "Costumes" },
+  { href: "#backstage", text: "Backstage" },
+  { href: "#performance", text: "Performance" },
+  { href: "#afterPerformance", text: "After Performance" },
   {
-    text: "Events",
+    text: "",
     subLinks: [
-      { href: "#events-online", text: "Online" },
-      { href: "#events-offline", text: "Offline" },
+      { href: "#events-online", text: "" },
+      { href: "#events-offline", text: "" },
     ],
   },
-  { href: "#registration", text: "Registration" },
-  // { href: "#services", text: "Services" },
-  { href: "#contact", text: "Contact" },
 ];
 
 function handleClick(e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) {
@@ -222,7 +224,7 @@ export default function Container(props: ContainerProps) {
           </button>
         </div>
         <div className="flex items-center gap-4">
-          <Link href="/" className="flex items-center gap-2">
+          {/* <Link href="/" className="flex items-center gap-2">
             <span className="relative flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-primary/30 bg-primary shadow-sm backdrop-blur sm:h-12 sm:w-12">
               <Image
                 src="/assets/image.png"
@@ -235,20 +237,20 @@ export default function Container(props: ContainerProps) {
             <span className="text-sm font-bold tracking-[0.18em] text-white/90 uppercase sm:text-base">
               Agronova'26
             </span>
-          </Link>
+          </Link> */}
 
           <div className="flex items-center gap-2 border-l border-white/20 pl-4">
             <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-white/20 shadow-sm backdrop-blur">
               <Image
-                src="/assets/tnauLogo.jpg"
-                alt="TNAU logo"
+                src="/assets/logo.jpg"
+                alt="Theyyam logo"
                 fill
                 sizes="36px"
                 className="object-cover"
               />
             </span>
             <span className="text-sm font-bold tracking-[0.18em] text-white/90 uppercase">
-              TNAU
+              THEYYAM
             </span>
           </div>
         </div>
@@ -278,7 +280,7 @@ export default function Container(props: ContainerProps) {
                 exit={{ x: "100%" }}
                 transition={{ duration: 1, type: "spring", bounce: 0.25 }}
               >
-                <div className="flex h-20 max-h-20 min-h-[60px] w-full items-center justify-between border-b pl-[22px] pr-1">
+                {/* <div className="flex h-20 max-h-20 min-h-[60px] w-full items-center justify-between border-b pl-[22px] pr-1">
                   <div className="flex items-center gap-3">
                     <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border shadow-sm">
                       <Image src="/assets/image.png" alt="Agronova logo" fill sizes="36px" className="object-cover" />
@@ -300,7 +302,7 @@ export default function Container(props: ContainerProps) {
                     <span className="sr-only">Open main menu</span>
                     <CrossIcon data-hide={!isOpen} />
                   </button>
-                </div>
+                </div> */}
 
                 <div className="flex h-full flex-col items-start justify-between overflow-y-auto">
                   {/* Links */}
@@ -332,7 +334,7 @@ export default function Container(props: ContainerProps) {
                   </ul>
                   <div className="flex min-h-fit w-full flex-col space-y-8 px-[22px] py-10">
                     <span className="text-sm text-muted-foreground">
-                      © {new Date().getFullYear()} Team.Agronova&apos;26. All rights reserved.
+                      © {new Date().getFullYear()} THEYYAM.
                     </span>
                   </div>
                 </div>

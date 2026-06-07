@@ -26,23 +26,23 @@ export default function Footer() {
     <footer className="w-full bg-gradient-to-t from-primary/[1%] to-transparent">
       <div className="container mx-auto flex flex-row items-center justify-between py-6">
         <span className="flex flex-row items-center space-x-4">
-          <p className="text-xs text-muted-foreground">
+          {/* <p className="text-xs text-muted-foreground">
             Made by Team.Agronova&apos;26
-          </p>
-          <hr className="hidden h-6 border-l border-muted md:flex" />
+          </p> */}
+          {/* <hr className="hidden h-6 border-l border-muted md:flex" /> */}
           <span className="flex hidden flex-row items-center space-x-2 md:flex">
             <p className="text-xs text-muted-foreground">Local time:</p>
             <p className="text-sm font-semibold">{time} UTC+1</p>
           </span>
         </span>
         <Link
-          href="mailto:tnau.agronova26@gmail.com"
+          href="mailto:deepana_ug24@thedesignvillage.org"
           passHref
           className="text-xs text-muted-foreground hover:text-foreground"
         >
           <Button variant={"outline"}>
             <MailIcon className="h-4 w-4 md:mr-2" />
-            <span className="hidden md:flex">tnau.agronova26@gmail.com</span>
+            <span className="hidden md:flex">deepana_ug24@thedesignvillage.org</span>
           </Button>
         </Link>
       </div>
