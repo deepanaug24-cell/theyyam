@@ -442,45 +442,28 @@ export default function Home() {
         <section
           id="home"
           data-scroll-section
-          className="min-h-screen flex w-full flex-col items-center justify-center"
+          className="relative w-full flex flex-col items-center justify-center bg-black"
         >
-          <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center flex-1">
-            <div
-              data-scroll
-              data-scroll-speed="-.01"
-              className="relative mx-auto w-full aspect-[4/3] md:aspect-[16/9]"
+          {/* Video — always fully visible, never cropped */}
+          <div className="w-full">
+            <video
+              className="w-full h-auto block"
+              autoPlay
+              loop
+              controls
+              playsInline
             >
-              <div className="flex justify-center items-center h-[600px]">
-
-                {/* <iframe
-                  src= "/assets/home.mp4"
-                  width="800"
-                  height="450"
-                  allow="autoplay">
-                </iframe> */}
-
-                <video
-                    className="w-[95vw] max-w-[1400px] h-auto"
-                    autoPlay
-                    loop
-                    controls
-                    playsInline
-                  >
-                    <source src="/assets/home.mp4" type="video/mp4" />
-                    Your browser does not support the video tag.
-                  </video>
-              </div>
-            </div>      
-             <span className="-mt-16 md:-mt-48 flex flex-row items-center justify-center space-x-2 relative z-30">
-                <div className="relative h-20">
-
-                </div>
-                <h2 className="text-justify text-2xl font-bold leading-relaxed tracking-tight text-white xl:text-[36px] xl:leading-[1.5]">
-                 THEYYAM ( A Vibrant Spiritual Art )
-               </h2>
-            </span>     
+              <source src="/assets/home.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
-         
+
+          {/* Text below video */}
+          <div className="w-full px-4 py-6 z-30">
+            <h2 className="text-center text-2xl font-bold leading-relaxed tracking-tight text-white xl:text-[36px] xl:leading-[1.5]">
+              THEYYAM ( A Vibrant Spiritual Art )
+            </h2>
+          </div>
         </section>
 
         {/* About */}
