@@ -70,9 +70,38 @@ export default function EventDetail({ event }: { event: typeof performance[0] })
         {/* Download Button - Below Poster */}
         <div className="mt-2 text-left">
           <p className="mb-2 text-white text-2xl font-semibold">
-            There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.
+            {event.description}
           </p>
         </div>
+
+            
+             {event.attire && (
+          
+          <div>
+              <div className="mt-5 text-left">
+                <p className="mb-2 text-primary text-2xl font-semibold">​The Attire (Kollam)</p>
+              </div>
+                <div className="mt-2 text-left">
+                <p className="mb-2 text-white text-2xl font-semibold">
+                 {event.attire}
+                </p>
+              </div>
+          </div>
+            )}
+
+             {event.makeup && (
+          
+          <div>
+              <div className="mt-5 text-left">
+                <p className="mb-2 text-primary text-2xl font-semibold">​The Makeup</p>
+              </div>
+                <div className="mt-2 text-left">
+                <p className="mb-2 text-white text-2xl font-semibold">
+                 {event.makeup}
+                </p>
+              </div>
+          </div>
+            )}
     </Container>
   );
 }

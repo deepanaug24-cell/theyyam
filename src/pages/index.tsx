@@ -445,20 +445,6 @@ export default function Home() {
           className="min-h-screen flex w-full flex-col items-center justify-center"
         >
           <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center flex-1">
-          {/* <div className="overflow-hidden bg-blue-600/20 py-3 border-b border-white/10 absolute top-20 left-20 right-20 rounded-lg">
-              <div className="flex animate-marquee whitespace-nowrap">
-                {[...Array(2)].map((_, i) => (
-                  <span key={i} className="shrink-0 flex items-center gap-8 px-8">
-                    {["Registration is extended", "Last date for registration 14/05/2026"].map((text, j) => (
-                      <span key={j} className="text-black flex items-center gap-8 text-sm font-bold tracking-widest uppercase">
-                        {text}
-                        <span className="text-black mx-2">✦</span>
-                      </span>
-                    ))}
-                  </span>
-                ))}
-              </div>
-            </div> */}
             <div
               data-scroll
               data-scroll-speed="-.01"
@@ -474,7 +460,7 @@ export default function Home() {
                 </iframe> */}
 
                 <video
-                    className="w-[800px] h-[450px]"
+                    className="w-[95vw] max-w-[1400px] h-auto"
                     autoPlay
                     loop
                     controls
@@ -484,33 +470,15 @@ export default function Home() {
                     Your browser does not support the video tag.
                   </video>
               </div>
-            </div>
-            <span className="-mt-16 md:-mt-48 flex flex-row items-center justify-center space-x-2 relative z-30">
-              {/* <Link href="#registration">
-                <Button>
-                  Register <ChevronRight className="ml-1 h-4 w-4" />
-                </Button>
-              </Link>
-                <Button
-                  variant="outline"
-                >
-                  <a href="/brochure.pdf" download className="w-full">Brochure</a>                
-                </Button>    
-                <Button>
-                  <a href="/general-instruction.pdf" download className="w-full">General Instruction</a>                
-                </Button>    
-                <Button
-                  variant="outline"
-                >
-                  <a href="/agenda.pdf" download className="w-full">Agenda</a>                
-                </Button>       */}
+            </div>      
+             <span className="-mt-16 md:-mt-48 flex flex-row items-center justify-center space-x-2 relative z-30">
                 <div className="relative h-20">
 
                 </div>
-                <h2 className="text-justify text-2xl font-bold leading-relaxed tracking-tight text-primary xl:text-[36px] xl:leading-[1.5]">
+                <h2 className="text-justify text-2xl font-bold leading-relaxed tracking-tight text-white xl:text-[36px] xl:leading-[1.5]">
                  THEYYAM ( A Vibrant Spiritual Art )
                </h2>
-            </span>
+            </span>     
           </div>
          
         </section>
