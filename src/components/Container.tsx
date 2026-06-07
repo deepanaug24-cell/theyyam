@@ -140,9 +140,9 @@ export default function Container(props: ContainerProps) {
   const { children, ...customMeta } = props;
   const router = useRouter();
   const meta = {
-    title: "Agronova'26",
-    description: `Tamil Nadu Agricultural University`,
-    image: "/KRJ512x512.png",
+    title: "Theyyam",
+    description: `Spiritual Art`,
+    image: "/KRJ512x512.jpg",
     type: "website",
     ...customMeta,
   };
@@ -194,13 +194,13 @@ export default function Container(props: ContainerProps) {
         <meta name="twitter:description" content={meta.description} />
         <meta name="twitter:image" content={meta.image} />
         <link rel="icon" href="/favicon-new.ico" sizes="any" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/KRJ16x16.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/KRJ32x32.png" />
-        <link rel="icon" type="image/png" sizes="192x192" href="/KRJ192x192.png" />
-        <link rel="icon" type="image/png" sizes="512x512" href="/KRJ512x512.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/KRJ16x16.jpg" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/KRJ32x32.jpg" />
+        <link rel="icon" type="image/png" sizes="192x192" href="/KRJ192x192.jpg" />
+        <link rel="icon" type="image/png" sizes="512x512" href="/KRJ512x512.jpg" />
         <link rel="shortcut icon" href="/favicon-new.ico" />
         <link rel="manifest" href="/manifest.json" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/KRJ180x180.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/KRJ180x180.jpg" />
       </Head>
       <nav
         className={cn(
